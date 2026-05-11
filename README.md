@@ -12,7 +12,7 @@ Senior Software Engineer specializing in **Agentic Engineering**, **AI-Integrate
 
 ---
 
-### Technical Arsenal
+### Tech Stack
 
 | Category | Tools & Technologies |
 | :--- | :--- |
@@ -29,12 +29,6 @@ Senior Software Engineer specializing in **Agentic Engineering**, **AI-Integrate
 - **B.Sc. in Information Technology (Hons)** | University of Colombo School of Computing (2nd Upper)
 - **Nehru Memorial Scholarship Scheme** | Top Candidate (2024/2025) 
 - **Samanthilake Memorial Medal** | Best Performance at Level III (2022) 
-
----
-
-### Stats & Activity
-![Abilucksan's GitHub stats](https://github-readme-stats.vercel.app/api?username=AbilucksanV2&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AbilucksanV2&layout=compact&theme=tokyonight)
 
 ---
 
